@@ -1,0 +1,18 @@
+GEOSITE INTEL - HOMEPAGE AND FAIRVIEW CORRECTIONS
+
+Upload these four files to the root of your existing GitHub repository,
+replacing the matching files:
+- index.html
+- portfolio.html
+- fairview-site-scenario.html
+- gsi.css
+
+The homepage report is straight, with a level caption and its full aspect ratio
+preserved. The incorrect Fairview illustration has been removed from the project
+page and portfolio listing. The portfolio uses a text-based workflow panel;
+the project page retains its documented methods and scenario information.
+No substitute property photo or map has been invented.
+
+This package is intended to apply over the previous redesign you uploaded.
+Local links, assets, anchors, and page structure checks passed across 15 pages.
+Browser visual verification remains unavailable in this environment.
