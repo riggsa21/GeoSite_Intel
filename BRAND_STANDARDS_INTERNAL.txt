@@ -8,7 +8,7 @@ Identity
 5. Use normal short hyphens (-) in visible copy, not long em or en dashes.
 
 Site hierarchy
-6. Present GeoSite Intelligence (land/property) and GSI Workflow Studio (custom automation) as distinct services with comparable prominence.
+6. Lead with GeoSite Intel land/property intelligence. Present GSI Workflow Studio GIS automation as a secondary supporting service.
 7. About contains founder background, degrees, research, and manuscript citations. Do not add a primary Research navigation tab.
 8. Portfolio contains separate sections for property research and automation. Every link goes to its actual case study or named section, not an unrelated generic page.
 9. Social is the home for Rowan & Pixel, social channels, and marketing shorts. No primary Rowan & Pixel tab.
