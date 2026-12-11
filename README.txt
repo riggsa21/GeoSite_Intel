@@ -11,3 +11,5 @@ PRICING: Basic maps starting at $199. This is for a basic map only using availab
 VISUALS: Existing GeoSite Intel project maps and contour artwork; forest-green and teal hero treatments, layered map presentation, colored section backgrounds, and shared scroll materialization on all HTML pages.
 
 Original public content retrieved December 11, 2026. Existing forms, external links, downloadable reports, and service claims are retained.
+
+SOCIAL PAGE UPDATE: Added X (@geositeintel) and BiggerPockets (amandar280), using the supplied handle and decoded profile QR code. For this update alone, upload social.html; shared styling and animation files are unchanged.
