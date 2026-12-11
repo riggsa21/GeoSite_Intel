@@ -1,11 +1,13 @@
-GEOSITE INTEL — HOMEPAGE SLIDE UPDATE
+GEOSITE INTEL — COMPLETE WEBSITE REFRESH, VERSION 3
 
-Preview: unzip this folder and open index.html in a browser. No installation or build is needed. Other-page links lead to the existing live geositeintel.com pages.
+Includes 14 HTML pages, local images, existing reports/downloads, shared styles, and shared JavaScript.
 
-Included: current homepage content and brand assets, a new three-message slide panel, one-time section reveals, mobile menu, and reduced-motion support. The panel changes every 7 seconds, pauses on hover or keyboard focus, and includes Previous, Next, numbered navigation, and Play/Pause. Without JavaScript all three messages remain readable. Motion preferences disable autoplay and animations initially.
+PREVIEW: Extract the ZIP, then open index.html. All packaged page links stay within the package. Scroll through each page to see soft materialization effects. Reduced-motion preferences intentionally show content immediately.
 
-Install: first back up the current homepage. Upload index.html, slide-messages.css, and slide-messages.js to the same public directory as your current index.html. Existing gsi.css, gsi.js, and images are included for convenient preview; they do not need replacing if unchanged. Keep existing pages, reports, and other files on the server. This ZIP is a homepage update, not a complete site backup. The live site has not been changed.
+INSTALL: Back up your website first. Upload the contents of this folder into the public website directory, preserving the folder structure. Replace matching files. Keep any existing server files not included in this package; this is not a full server backup. Upload site-refresh.css and site-refresh.js along with ALL HTML pages. Versioned references refresh the new styles and animation code. No live changes have been made by this task.
 
-Edit messages: search index.html for message-slide. Keep the three articles and three numbered controls in sync. Timing is in slide-messages.js (7000 milliseconds). Original homepage retrieved from https://geositeintel.com/ on December 11, 2026. Design reference: https://crystalgrivers.com/; no reference-site assets or testimonials are copied.
+PRICING: Basic maps starting at $199. This is for a basic map only using available data and an agreed scope. Property research, environmental screening, multi-map reports, data work, and advanced analysis are quoted separately. Final scope and price are confirmed before work starts.
 
-VERSION 2: Slow 1.5-second left/right scroll entrances (160px desktop, 85px mobile), staggered cards, hero entrances, and full-width 1.1-second message transitions. Upload all three updated files: index.html, slide-messages.css, slide-messages.js. Reload the page, then scroll to see entrances. Reduced-motion preferences disable animation. CSS and JS references include ?v=2 to refresh cached files.
+VISUALS: Existing GeoSite Intel project maps and contour artwork; forest-green and teal hero treatments, layered map presentation, colored section backgrounds, and shared scroll materialization on all HTML pages.
+
+Original public content retrieved December 11, 2026. Existing forms, external links, downloadable reports, and service claims are retained.
