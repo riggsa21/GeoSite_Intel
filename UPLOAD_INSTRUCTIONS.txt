@@ -1,40 +1,22 @@
-GEOSITE INTEL — CLIMATE-INFORMED HOMEPAGE REFRESH
+GEOSITE INTEL | MERGED WEBSITE UPDATE V4
+December 17, 2026
 
-WHAT THIS PACKAGE DOES
-- Repositions GeoSite Intel around geospatial research, environmental and climate context, GIS data support, and workflow automation.
-- Makes engineering, environmental, planning and land-development professionals the primary audience.
-- Preserves the GeoSite Intel name, tagline, existing logo and portfolio links.
-- Gives climate context a prominent place: seasonal sun and shade, wind-pattern context, vegetation/canopy, historical climate data and heat exposure context.
-- Explains that GeoSite complements licensed professionals rather than replacing engineering, surveying or architectural services.
-- Includes responsive navigation, scroll-triggered slide-in animations, an animated conceptual climate illustration, accessibility support and reduced-motion handling.
+This package merges the original climate-focused homepage, the V3 mobile fixes, and the interactive Kasson Road map demonstration. V3 is the authoritative homepage base.
 
-PREVIEW ON YOUR LAPTOP
-1. Extract this ZIP file.
-2. Open the extracted folder.
-3. Double-click index.html to open it in Chrome or Edge.
-4. Make sure you are connected to the internet. The page uses the existing GeoSite logo and map images hosted on geositeintel.com, and links to existing project pages.
-5. Scroll down to see the slide-in sections and animated wind illustration. Resize the browser to test the mobile menu.
+PREVIEW
+1. Extract all files into a single folder.
+2. Open index.html in Chrome or Edge. Internet is needed for existing online logo and portfolio maps; the Kasson maps, shadow data and scripts are bundled and work locally.
+3. Click Explore our climate demonstration. Switch between winter and summer, toggle shadows, and enlarge either map. On narrow screens the cards stack and maps stay square.
 
-PUBLISHING TO THE EXISTING WEBSITE
-IMPORTANT: This package changes ONLY the homepage. It does not replace the rest of the website.
+DEPLOY (GitHub Pages)
+1. Back up your current website files or create a branch.
+2. Upload index.html and kasson-integrated.css to the same publishing directory as the current homepage. Replace the existing index.html.
+3. Upload the entire climate-demo folder alongside those files, retaining its assets subfolder. Do not flatten the folder or replace the homepage with climate-demo/index.html.
+4. Keep your existing logo, portfolio, all other pages, images, and custom-domain configuration. Do not delete them.
+5. Commit and allow GitHub Pages to deploy. Check https://geositeintel.com/?v=4 on your phone, and https://geositeintel.com/climate-demo/ to verify the new page.
 
-1. Open the existing GeoSite Intel GitHub Pages repository.
-2. Make a backup of the current index.html (or rely on GitHub's commit history).
-3. Upload ONLY the new index.html from this package into the same folder as the current live index.html.
-4. Replace the existing index.html.
-5. Do NOT upload the ZIP file or the containing folder.
-6. Do NOT delete or replace existing CSS files, project pages, images, logo, contact page, sitemap.xml, robots.txt or other site files.
-7. Commit with a message such as: Refresh homepage for climate-informed geospatial services.
-8. After GitHub Pages deploys, visit https://geositeintel.com/ and hard-refresh the page (Ctrl+F5).
+SCOPE
+The Kasson Road demonstration is a six-home hypothetical comparison of placement and orientation using the supplied maps and source data. It does not claim engineering approval, modeled indoor performance, or energy savings. The source notes and limitations remain intact. No live website files have been changed.
 
-BEFORE PUBLISHING
-- Review the language and service descriptions.
-- The licensing board's written response is still pending. The page intentionally describes GeoSite's role as GIS research, data preparation, visualization and automation support, not professional engineering, surveying, architecture, permitting or certified climate-risk services.
-- Keep project scopes and deliverables within the services confirmed as permissible under applicable North Carolina requirements.
-- The climate illustration is conceptual, not a site-specific model or measured result.
-- The portfolio cards point to existing GeoSite pages. Confirm those pages remain live before publishing.
-
-FILES
-- index.html: replacement homepage only.
-- UPLOAD_INSTRUCTIONS.txt: preview and publishing instructions.
-- README.txt: package overview and notes.
+VALIDATION
+Static checks passed: both pages have unique IDs, all local links and assets resolve, both demo maps are 1000 × 1000, and the original seasonal shadow data and JavaScript are included. JavaScript syntax and CSS parsing passed. A browser rendering test could not be completed because this environment blocks page navigation. Preview on desktop and phone before publishing; live images and live deployment have not been verified.
