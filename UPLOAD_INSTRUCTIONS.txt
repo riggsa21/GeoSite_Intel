@@ -1,12 +1,40 @@
-GeoSite Intel — responsive maps fix (version 3)
+GEOSITE INTEL — CLIMATE-INFORMED HOMEPAGE REFRESH
 
-This is a replacement homepage only. All existing images and other pages remain on your website. The page uses the existing online logo and images, so an internet connection is required to preview those images.
+WHAT THIS PACKAGE DOES
+- Repositions GeoSite Intel around geospatial research, environmental and climate context, GIS data support, and workflow automation.
+- Makes engineering, environmental, planning and land-development professionals the primary audience.
+- Preserves the GeoSite Intel name, tagline, existing logo and portfolio links.
+- Gives climate context a prominent place: seasonal sun and shade, wind-pattern context, vegetation/canopy, historical climate data and heat exposure context.
+- Explains that GeoSite complements licensed professionals rather than replacing engineering, surveying or architectural services.
+- Includes responsive navigation, scroll-triggered slide-in animations, an animated conceptual climate illustration, accessibility support and reduced-motion handling.
 
-1. Extract the ZIP on your laptop and open index.html to preview.
-2. Back up the current index.html in your GitHub Pages repository.
-3. Upload ONLY the new index.html into the same directory as the live index.html, replacing it. Do not delete any existing images or other pages.
-4. Commit the change and allow GitHub Pages to deploy.
-5. Open https://geositeintel.com/?v=3 on your phone to bypass the previously cached homepage, or refresh in a private tab.
-6. Check the hero map, terrain and watershed figures, and all three Selected Work previews. They should display in their original proportions. The hero caption now sits below the map on phones. The other homepage content and links remain unchanged.
+PREVIEW ON YOUR LAPTOP
+1. Extract this ZIP file.
+2. Open the extracted folder.
+3. Double-click index.html to open it in Chrome or Edge.
+4. Make sure you are connected to the internet. The page uses the existing GeoSite logo and map images hosted on geositeintel.com, and links to existing project pages.
+5. Scroll down to see the slide-in sections and animated wind illustration. Resize the browser to test the mobile menu.
 
-Desktop scroll animations remain. On phones, scroll reveals move vertically to avoid horizontal overflow. Portfolio thumbnails use contain rather than crop, and on phones they grow naturally to show the full page.
+PUBLISHING TO THE EXISTING WEBSITE
+IMPORTANT: This package changes ONLY the homepage. It does not replace the rest of the website.
+
+1. Open the existing GeoSite Intel GitHub Pages repository.
+2. Make a backup of the current index.html (or rely on GitHub's commit history).
+3. Upload ONLY the new index.html from this package into the same folder as the current live index.html.
+4. Replace the existing index.html.
+5. Do NOT upload the ZIP file or the containing folder.
+6. Do NOT delete or replace existing CSS files, project pages, images, logo, contact page, sitemap.xml, robots.txt or other site files.
+7. Commit with a message such as: Refresh homepage for climate-informed geospatial services.
+8. After GitHub Pages deploys, visit https://geositeintel.com/ and hard-refresh the page (Ctrl+F5).
+
+BEFORE PUBLISHING
+- Review the language and service descriptions.
+- The licensing board's written response is still pending. The page intentionally describes GeoSite's role as GIS research, data preparation, visualization and automation support, not professional engineering, surveying, architecture, permitting or certified climate-risk services.
+- Keep project scopes and deliverables within the services confirmed as permissible under applicable North Carolina requirements.
+- The climate illustration is conceptual, not a site-specific model or measured result.
+- The portfolio cards point to existing GeoSite pages. Confirm those pages remain live before publishing.
+
+FILES
+- index.html: replacement homepage only.
+- UPLOAD_INSTRUCTIONS.txt: preview and publishing instructions.
+- README.txt: package overview and notes.
