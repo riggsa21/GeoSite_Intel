@@ -1,30 +1,11 @@
-GEOSITE INTEL — MAP PORTFOLIO + HUMOROUS CHARACTER IMAGES — OCT 16 2026
+GEOSITE INTEL V5 — SAFE CLIMATE DEMO REPAIR
 
-ONE EASY GITHUB UPLOAD — all update files are in this single folder.
+This is a repair patch, not a complete site replacement. It uses the V3 mobile-fixed homepage as its base and separates the interactive Kasson Road demonstration from the homepage. The homepage includes the two map previews. All Kasson imagery, styles, and scripts are embedded into the two HTML files; no new folders or CSS/JS uploads are required.
 
-WHAT IS FIXED
-• The GIS Work page now displays a functional gallery with three existing published map images and a working 13-page report link.
-• A button also opens the older map portfolio (portfolio.html), which is still available online and should be preserved.
-• New office mascot illustrations appear on the homepage and two automation pages.
-• The girl is shown celebrating by tossing documents and (in the other illustration) covered in sticky notes, with her coffee.
-• Responsive styling keeps images organized in cards rather than giant full-width graphics.
+1. Back up the existing publishing branch or note its current commit.
+2. Extract this ZIP to a local folder. Open index.html and click the climate demonstration link. The demo should switch seasons, show/hide shadows and enlarge maps. The existing GeoSite logo and portfolio images still use their original live URLs, so the preview needs internet for those images.
+3. In the SAME GitHub Pages publishing directory where the original homepage lived, upload ONLY index.html and kasson-climate-demo.html together. Do not upload READ_ME_FIRST.txt. Replace index.html, add kasson-climate-demo.html. Do not upload the ZIP itself. Do not delete or replace existing site assets, other pages, CNAME or configuration.
+4. Wait for the GitHub Pages deployment to finish in GitHub Actions. Test https://geositeintel.com/?v=5 and https://geositeintel.com/kasson-climate-demo.html?v=5 on desktop and mobile.
+5. V4's kasson-integrated.css and climate-demo/ folder are no longer referenced by the homepage. They can remain in the repository for now; do not remove unrelated files.
 
-HOW TO UPLOAD
-1. Extract ZIP; open extracted directory.
-2. Select all files within it (not the ZIP itself).
-3. GitHub website repository → root folder → Add file → Upload files.
-4. Drag the files together. Commit changes and allow Pages to deploy.
-5. Hard-refresh browser (Ctrl + Shift + R); check index.html, work.html, services.html, business-automation.html.
-
-IMPORTANT — DO NOT DELETE PREVIOUS FILES
-This is a PATCH, not a complete new website. Keep the old portfolio.html, map image files, PDFs, CNAME, and all untouched HTML/CSS assets.
-The original map images and PDF used here were publicly accessible on geositeintel.com at the time of checking. This ZIP only LINKS to those existing assets, rather than copying them. If any image is missing from the repo after deletion or renaming, restore its original file with the exact spelling and capitalization:
-- gsi-hydro-parcel-drainage.png
-- gsi-development-expansion.png
-- Case_02_North_Edwards Rd.jpg (URL shown encoded as %20)
-- GeoSite_0_Mills_Rd_Property_Intelligence_Report.pdf
-- portfolio.html
-
-The previous web package had a GIS Work page of text descriptions but no links to original map portfolio assets, causing an apparent "missing files" experience. That navigation/asset-link gap is fixed in work.html.
-
-Optional: retain original gallery at portfolio.html. The new GIS Work page provides a front-end gallery linked into its existing files.
+If other existing pages or images were accidentally overwritten during V4 upload, this patch does not restore those files. Restore them from your last working GitHub commit. The V3 rollback ZIP is also available separately if you need to restore just the homepage.
