@@ -1,15 +1,19 @@
-GEOSITE INTEL — COMPLETE WEBSITE REFRESH, VERSION 3
+GeoSite Intel Climate-Informed Homepage Refresh
 
-Includes 14 HTML pages, local images, existing reports/downloads, shared styles, and shared JavaScript.
+This is a self-contained homepage refresh for the existing GeoSite Intel website. It is designed to be previewed locally and then published by replacing only the existing root index.html file in the current GitHub Pages repository.
 
-PREVIEW: Extract the ZIP, then open index.html. All packaged page links stay within the package. Scroll through each page to see soft materialization effects. Reduced-motion preferences intentionally show content immediately.
+The new positioning is:
+“Build with nature. Not against it.”
 
-INSTALL: Back up your website first. Upload the contents of this folder into the public website directory, preserving the folder structure. Replace matching files. Keep any existing server files not included in this package; this is not a full server backup. Upload site-refresh.css and site-refresh.js along with ALL HTML pages. Versioned references refresh the new styles and animation code. No live changes have been made by this task.
+Primary audience:
+Engineering consultancies, environmental professionals, planning teams and land-development professionals.
 
-PRICING: Basic maps starting at $199. This is for a basic map only using available data and an agreed scope. Property research, environmental screening, multi-map reports, data work, and advanced analysis are quoted separately. Final scope and price are confirmed before work starts.
+Core areas:
+- GIS data preparation and integration
+- Environmental and landscape context
+- Climate data visualization and geographic context
+- GIS automation and quality support
 
-VISUALS: Existing GeoSite Intel project maps and contour artwork; forest-green and teal hero treatments, layered map presentation, colored section backgrounds, and shared scroll materialization on all HTML pages.
+The package intentionally avoids presenting GeoSite Intel as an engineering, surveying, architectural or permitting provider. The licensing board's written guidance is pending. Review UPLOAD_INSTRUCTIONS.txt before publishing.
 
-Original public content retrieved December 11, 2026. Existing forms, external links, downloadable reports, and service claims are retained.
-
-SOCIAL PAGE UPDATE: Added X (@geositeintel) and BiggerPockets (amandar280), using the supplied handle and decoded profile QR code. For this update alone, upload social.html; shared styling and animation files are unchanged.
+All styles, scripts, icons and the conceptual climate illustration are embedded in index.html. Existing GeoSite logo and map images are loaded from the live website, so an internet connection is needed for a full local preview.
