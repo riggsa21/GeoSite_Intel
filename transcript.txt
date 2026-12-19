@@ -1,0 +1,27 @@
+This is Allen Road in Greenville, North Carolina. We’re using this real parcel to explore a possible sixty-home neighborhood.
+
+Our guiding idea is simple: work with the environment, not against it. That means allowing the sun, wind, trees, water, and terrain to help shape the design.
+
+The orange shapes are mock homes. Turning a home changes which walls face the sun and wind. Thoughtful orientation may welcome winter sunshine while making unwanted summer sun easier to shade. But no single orientation is best for every season or every goal.
+
+The green symbols represent proposed trees and windbreaks. Trees that lose their leaves can provide summer shade while allowing more winter light through. Their location also matters for roots, access, and useful breezes. Simply adding more trees does not guarantee better performance.
+
+Next, the colors show how steep the ground is. Green indicates gentler slopes; orange and red indicate steeper ground. Contour lines connect places at the same elevation. Blue arrows show the local downhill direction.
+
+Now let’s compare specific choices. We keep the home’s dimensions the same and change one thing at a time.
+
+First, we rotate the home. At three on a summer afternoon, the changed orientation presents less wall area toward the sun—about thirty-five percent less in this geometric test.
+
+That may help limit unwanted afternoon solar exposure. It does not mean thirty-five percent lower energy use. Windows, roofs, insulation, surrounding shade, and heating and cooling systems still matter.
+
+Now change the sun’s position. At noon, that same rotation exposes more wall area to the southern sun. Additional winter sunlight may be welcome, while summer exposure may require more shade. This is the tradeoff: better for one condition can be less helpful for another.
+
+Next, we move a tree thirty feet. The first position misses our sample south-yard area. The changed position shades about forty-six percent of it at this moment. That is a yard-shadow comparison, not a measured change in indoor temperature.
+
+Finally, we move a windbreak. Its illustrated downstream strip overlaps more of the home’s footprint.
+
+But when the wind changes direction, the same strip misses the home. This demonstrates sensitivity to placement and direction—not a prediction of wind-speed reduction or storm protection.
+
+The lesson is to compare benefits and tradeoffs before committing to a layout.
+
+Work with the environment, not against it. GeoSite Intel, see beyond the property line.
