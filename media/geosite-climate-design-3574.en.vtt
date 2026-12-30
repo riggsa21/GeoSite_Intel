@@ -1,0 +1,171 @@
+WEBVTT
+
+1
+00:00:00.560 --> 00:00:05.100
+Have you ever had a patio that was too hot to use in summer?
+
+2
+00:00:05.100 --> 00:00:09.310
+Or a bright winter day when your living room still felt dark?
+
+3
+00:00:09.310 --> 00:00:15.810
+Add a cold wind across the porch, and the same property can feel uncomfortable in completely different ways.
+
+4
+00:00:16.260 --> 00:00:19.070
+We cannot move the sun or change the weather.
+
+5
+00:00:19.070 --> 00:00:24.033
+But before we build, we can change where the house, windows, patio and trees go.
+
+6
+00:00:24.033 --> 00:00:27.430
+These are established design ideas.
+
+7
+00:00:27.840 --> 00:00:34.890
+NC State Extension and the U.S. Department of Energy
+recommend planning shade, sunlight and wind protection together.
+
+8
+00:00:35.180 --> 00:00:41.130
+NC State’s Solar House in Raleigh is a real example of using a home’s design to work with the seasons.
+
+9
+00:00:41.640 --> 00:00:45.970
+Here, we’re exploring those ideas on a real parcel in Greenville, North Carolina.
+
+10
+00:00:46.380 --> 00:00:52.210
+The site data is real. The sixty homes and proposed trees are a design exercise.
+
+11
+00:00:52.640 --> 00:00:56.750
+Let’s start with just one house in QGIS, our mapping software.
+
+12
+00:00:57.180 --> 00:01:00.870
+The little roof marks the house. The yellow rectangle is the patio.
+
+13
+00:01:01.240 --> 00:01:05.110
+Green symbols show trees, and purple shows where their shadows land.
+
+14
+00:01:05.200 --> 00:01:09.270
+At three on a summer afternoon, this patio is still in direct sun.
+
+15
+00:01:09.320 --> 00:01:12.790
+There are trees nearby, but their shade misses the sitting area.
+
+16
+00:01:13.820 --> 00:01:16.970
+Now switch layouts. The shade reaches the patio.
+
+17
+00:01:17.380 --> 00:01:22.890
+That is the important question: does the shade reach the place people use, at the time they use it?
+
+18
+00:01:23.240 --> 00:01:26.110
+But more shade is not always the best answer.
+
+19
+00:01:26.360 --> 00:01:31.970
+A planting arrangement that helps in summer could also block winter sunlight or a useful breeze.
+
+20
+00:01:32.460 --> 00:01:38.410
+Now look at winter. Sunshine in the yard does not guarantee sunshine through the living-room windows.
+
+21
+00:01:38.700 --> 00:01:41.890
+We hide the roof so you can see inside the house outline.
+
+22
+00:01:42.100 --> 00:01:45.270
+The gold patches show where sunlight could reach the floor.
+
+23
+00:01:45.560 --> 00:01:50.430
+Turning the living windows toward the winter sun creates an opportunity for more light and warmth.
+
+24
+00:01:50.740 --> 00:01:56.510
+Summer shading still needs careful design so those same windows do not become a source of unwanted heat.
+
+25
+00:01:56.880 --> 00:02:02.490
+Wind requires another check. Local airport records help us identify the directions to investigate.
+
+26
+00:02:02.720 --> 00:02:05.400
+We can leave approaches open for useful summer breezes
+
+27
+00:02:05.400 --> 00:02:08.467
+and consider evergreen shelter on the cold-wind side.
+
+28
+00:02:08.480 --> 00:02:11.470
+But a few trees and arrows do not prove protection.
+
+29
+00:02:11.720 --> 00:02:14.730
+Tree height, density, gaps and distance all matter.
+
+30
+00:02:14.860 --> 00:02:18.970
+And hot, humid outside air is not always helpful for cooling indoors.
+
+31
+00:02:19.360 --> 00:02:23.210
+Now zoom out to the neighborhood. The reference repeats a regular arrangement.
+
+32
+00:02:23.580 --> 00:02:26.430
+Shade-first prioritizes afternoon patio shade.
+
+33
+00:02:26.430 --> 00:02:32.990
+Balanced gives up some shade to preserve other benefits,
+including winter sunlight and more open summer wind approaches.
+
+34
+00:02:33.520 --> 00:02:35.890
+None of these layouts solves every problem.
+
+35
+00:02:36.020 --> 00:02:39.290
+Wet ground still needs field investigation and drainage planning.
+
+36
+00:02:39.640 --> 00:02:42.433
+Moving a house does not make poorly drained soil dry.
+
+37
+00:02:42.460 --> 00:02:47.210
+The goal is to make better placement decisions before construction, and to check each home,
+
+38
+00:02:47.210 --> 00:02:52.030
+rather than letting a good neighborhood average hide an uncomfortable yard or a dark room.
+
+39
+00:02:52.200 --> 00:02:54.630
+Shade where you sit. Welcome winter sunlight.
+
+40
+00:02:54.820 --> 00:02:58.350
+Plan for seasonal wind. Respect the ground beneath the house.
+
+41
+00:02:58.780 --> 00:03:00.970
+Work with the environment, not against it.
+
+42
+00:03:01.140 --> 00:03:03.990
+GeoSite Intel. See beyond the property line.
